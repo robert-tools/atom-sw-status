@@ -1,21 +1,21 @@
-# 🗂️ @robert.tools/sample
+# 🗂️ @robert.tools/atom-sw-status
 
-<description>
+Status of the Service Worker
 
 ## 📜 Usage
 
 ### 🟢 Installation
 
 ```bash
-npm install @robert.tools/sample
+npm install @robert.tools/atom-sw-status
 ```
 
 ### 📝 Sample usage
 
 ```typescript
-import { <name> } from '@robert.tools/sample';
+import { atom-sw-status } from '@robert.tools/atom-sw-status';
 
-<name>('hello'); // '<name>: hello'
+atom-sw-status('hello'); // 'atom-sw-status: hello'
 ```
 
 ## 🗃️ commands
