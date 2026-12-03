@@ -13,17 +13,10 @@ npm install @robert.tools/atom-sw-status
 ### 📝 Sample usage
 
 ```typescript
-import { atom-sw-status } from '@robert.tools/atom-sw-status';
+import { activateServiceWorkerCheck } from '@robert.tools/atom-sw-status';
 
-atom-sw-status('hello'); // 'atom-sw-status: hello'
+activateServiceWorkerCheck(); //
 ```
-
-## 🗃️ commands
-
-After an npm install with `npm i` the following commands are available:
-
-* initialize placeholders: `npm run init <semantic>`
-* release a new version: `npm run release <semantic>`
 
 ## ⚖️ Notes
 

@@ -4,4 +4,4 @@
 
 ### ⚙️ chore
 
-- initial setup
+- initial setup of sw status component
